@@ -1,0 +1,171 @@
+Create a premium e-commerce website for "VAARA" - a 3D printing and custom 3D character products company.
+
+TECH STACK:
+- Framework: Next.js 14 (App Router)
+- Styling: Tailwind CSS
+- Animations: Framer Motion
+- Icons: React Icons
+- 3D Viewer: React Three Fiber (Three.js)
+
+BRAND IDENTITY:
+Colors:
+- Primary Brown: #492c28 (navbar, text, headings)
+- Primary Orange: #d65300 (CTAs, accents, hover states)
+- Primary Beige: #ebd7d0 (backgrounds, sections)
+
+Design Style:
+- Premium and modern
+- Tech-driven with creative flair
+- Smooth animations and micro-interactions
+- Soft shadows, rounded corners
+- Mobile-first responsive design
+
+PAGES TO CREATE:
+
+1. HOME PAGE:
+   - Sticky navbar (brown bg, white text, VAARA logo in orange)
+   - Animated hero section with:
+     * Large heading with gradient text
+     * Subtitle about 3D printing
+     * Two CTAs: "Start Customizing" (orange) and "View Products" (outline)
+     * 3D rotating placeholder (use Three.js or placeholder)
+     * Stats section (customers, models created, rating)
+   - "How It Works" section (4 steps with icons)
+   - Featured products grid (3-4 products with images, price, quick view)
+   - Customer testimonials carousel
+   - Footer (4 columns: About, Quick Links, Support, Contact with social icons)
+
+2. PRODUCTS PAGE:
+   - Product grid layout
+   - Filters sidebar (category, price range, size)
+   - Sort options (price, popularity, newest)
+   - Product cards with:
+     * Image with hover zoom effect
+     * Title, price, rating
+     * "Quick View" and "Add to Cart" buttons
+   - Pagination
+
+3. PRODUCT DETAIL PAGE:
+   - Image gallery with thumbnails
+   - 3D model viewer (rotatable placeholder for now)
+   - Product info (title, price, description)
+   - Customization options:
+     * Size selector (10cm, 15cm, 20cm - radio buttons)
+     * Style selector (Realistic, Cartoon, Anime, Chibi - image cards)
+     * Material/Finish dropdown
+     * Pose selection (if applicable)
+   - Real-time price update based on selections
+   - Quantity selector
+   - "Add to Cart" button (orange, prominent)
+   - Related products section
+
+4. CUSTOMIZE PAGE:
+   - Step-by-step customization wizard:
+     * Step 1: Upload image (drag & drop area)
+     * Step 2: Choose size (visual cards with dimensions)
+     * Step 3: Select style (image examples)
+     * Step 4: Pick pose (if applicable)
+     * Step 5: Review & pricing
+   - Progress indicator (stepper)
+   - Live preview panel (sticky sidebar)
+   - Price breakdown
+   - "Add to Cart" button
+
+5. HOW IT WORKS PAGE:
+   - Hero section
+   - Timeline/Steps section (visual flowchart):
+     * Upload your photo
+     * Choose customization
+     * We print in 3D
+     * Fast delivery
+   - FAQ accordion
+   - Video section (placeholder)
+
+6. CART PAGE:
+   - Cart items list with:
+     * Product image & thumbnail
+     * Customization details
+     * Quantity adjuster
+     * Remove button
+     * Subtotal
+   - Cart summary sidebar:
+     * Subtotal
+     * Shipping estimate
+     * Tax
+     * Total (bold, large)
+     * "Proceed to Checkout" button
+
+7. CHECKOUT PAGE:
+   - Multi-step form:
+     * Contact info (email, phone)
+     * Shipping address
+     * Payment method selection
+   - Order summary sidebar
+   - Payment gateway integration placeholder (Razorpay/Stripe UI)
+
+8. LOGIN/SIGNUP PAGE:
+   - Clean centered card design
+   - OTP-based login:
+     * Phone/Email input
+     * "Send OTP" button
+     * OTP verification input (6 digits)
+     * Auto-submit on complete
+   - "New user? Sign up" toggle
+
+9. USER DASHBOARD:
+   - Sidebar navigation
+   - Order history table
+   - Track order section
+   - Profile settings
+   - Saved addresses
+
+10. ADMIN DASHBOARD:
+    - Stats cards (total orders, revenue, pending)
+    - Orders table with status badges
+    - Quick actions (view, update status, print label)
+    - Upload image management
+    - Customer list
+
+COMPONENTS TO CREATE:
+- Navbar (sticky, mobile responsive with hamburger menu)
+- Footer
+- Button (3 variants: primary, secondary, outline)
+- ProductCard
+- CustomizationOption
+- PriceDisplay
+- CartItem
+- OrderStatusBadge
+- ImageUploader (drag & drop)
+- StepIndicator
+- ReviewCard
+
+KEY FEATURES:
+- All pages fully responsive (mobile, tablet, desktop)
+- Smooth page transitions
+- Hover effects on buttons and cards
+- Loading states for async operations
+- Toast notifications for actions
+- Form validation
+- Accessibility (ARIA labels, keyboard navigation)
+
+ANIMATIONS:
+- Fade in on scroll (use Framer Motion)
+- Hover scale on buttons (1.05x)
+- Smooth page transitions
+- 3D object rotation
+- Cart badge bounce on item add
+
+SEO:
+- Proper meta tags on all pages
+- Semantic HTML
+- Alt tags on images
+- Structured data for products
+
+START WITH:
+1. Create project structure
+2. Set up Tailwind config with VAARA colors
+3. Build Navbar and Footer components
+4. Create Home page with hero section
+5. Build remaining pages step by step
+
+Make it production-ready, clean, and scalable. Focus on premium design quality.
