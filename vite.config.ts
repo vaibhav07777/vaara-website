@@ -48,4 +48,6 @@ export default defineConfig({
       deny: ["**/.*"],
     },
   },
+  // ADD THIS LINE - Required for .env variables to work!
+  envPrefix: 'VITE_',
 });

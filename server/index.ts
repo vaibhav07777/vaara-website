@@ -84,7 +84,7 @@ app.use((req, res, next) => {
   // Other ports are firewalled. Default to 5000 if not specified.
   // this serves both the API and the client.
   // It is the only port that is not firewalled.
-  const port = parseInt(process.env.PORT || "5000", 10);
+  const port = parseInt(process.env.PORT || "3000", 10);
   httpServer.listen(
     {
       port,
@@ -92,7 +92,13 @@ app.use((req, res, next) => {
       reusePort: true,
     },
     () => {
-      log(`serving on port ${port}`);
+      console.log('\n');
+      console.log('  🚀 Server is running!');
+      console.log('  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+      console.log(`  ➜  Local:   \x1b[36mhttp://localhost:${port}\x1b[0m`);
+      console.log(`  ➜  Network: \x1b[36mhttp://0.0.0.0:${port}\x1b[0m`);
+      console.log('  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+      console.log('\n');
     },
   );
 })();
